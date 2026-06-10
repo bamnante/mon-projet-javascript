@@ -1,0 +1,77 @@
+{
+  "recettes": [
+    {
+      "id": "1",
+      "titre": "Poulet Tikka Masala",
+      "ingredients": "500g de poulet, 200ml de crème fraîche, 2 oignons, 3 gousses d'ail, 400g de tomates concassées, 2 cuillères à soupe de garam masala, 1 cuillère à café de curcuma, 1 cuillère à café de cumin, sel, poivre, coriandre fraîche, riz basmati",
+      "instructions": "1. Coupez le poulet en morceaux et faites-le mariner dans le yaourt avec les épices pendant 30 minutes.\n2. Faites revenir les oignons et l'ail dans une poêle avec un peu d'huile.\n3. Ajoutez les tomates concassées et laissez mijoter 10 minutes.\n4. Ajoutez le poulet mariné et la crème fraîche.\n5. Laissez cuire à feu doux pendant 25 minutes en remuant régulièrement.\n6. Servez avec du riz basmati et garnissez de coriandre fraîche.",
+      "imageUrl": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800",
+      "temps": "45 min",
+      "categorie": "Plat"
+    },
+    {
+      "id": "2",
+      "titre": "Tarte au Citron Meringuée",
+      "ingredients": "1 pâte sablée, 3 citrons jaunes, 150g de sucre, 3 œufs, 50g de beurre, 20g de maïzena, 3 blancs d'œufs, 150g de sucre glace",
+      "instructions": "1. Préchauffez le four à 180°C.\n2. Étalez la pâte dans un moule à tarte et piquez le fond avec une fourchette.\n3. Faites cuire à blanc pendant 15 minutes.\n4. Pressez les citrons et mélangez le jus avec le sucre, les œufs et la maïzena.\n5. Faites chauffer à feu doux en remuant jusqu'à épaississement.\n6. Ajoutez le beurre hors du feu et versez sur le fond de tarte.\n7. Montez les blancs en neige ferme avec le sucre glace.\n8. Déposez la meringue sur la crème au citron.\n9. Enfournez 10 minutes à 200°C jusqu'à ce que la meringue soit dorée.",
+      "imageUrl": "https://images.unsplash.com/photo-1519915028121-7d3463d20b13?w=800",
+      "temps": "60 min",
+      "categorie": "Dessert"
+    },
+    {
+      "id": "4",
+      "titre": "Salade César Classique",
+      "ingredients": "1 laitue romaine, 100g de croûtons, 50g de parmesan en copeaux, 2 filets de poulet grillé, 2 anchois, 1 jaune d'œuf, 1 gousse d'ail, 1 cuillère à soupe de moutarde de Dijon, jus d'un citron, 100ml d'huile d'olive, sel, poivre",
+      "instructions": "1. Préparez la sauce César : mixez les anchois, l'ail, le jaune d'œuf, la moutarde et le jus de citron.\n2. Ajoutez l'huile d'olive en filet en continuant de mixer.\n3. Assaisonnez de sel et poivre.\n4. Lavez et essorez la laitue, puis coupez-la en morceaux.\n5. Grillez le poulet et coupez-le en tranches.\n6. Dans un grand saladier, mélangez la laitue avec la sauce.\n7. Ajoutez les croûtons, le poulet et les copeaux de parmesan.\n8. Servez immédiatement.",
+      "imageUrl": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?w=800",
+      "temps": "20 min",
+      "categorie": "Entrée"
+    },
+    {
+      "id": "5",
+      "titre": "Sushi Maki au Saumon",
+      "ingredients": "300g de riz à sushi, 350ml d'eau, 3 cuillères à soupe de vinaigre de riz, 1 cuillère à soupe de sucre, 1 cuillère à café de sel, 4 feuilles d'algue nori, 150g de saumon frais (qualité sashimi), 1 avocat, sauce soja, wasabi",
+      "instructions": "1. Rincez le riz plusieurs fois jusqu'à ce que l'eau soit claire, puis faites-le cuire dans l'eau.\n2. Mélangez le vinaigre de riz, le sucre et le sel, puis incorporez délicatement ce mélange au riz cuit encore chaud.\n3. Laissez refroidir le riz à température ambiante.\n4. Coupez le saumon et l'avocat en fines lanières.\n5. Posez une feuille de nori sur un tapis de bambou (makisu).\n6. Étalez une couche de riz sur la feuille en laissant une bande vide de 2 cm en haut.\n7. Déposez des lanières de saumon et d'avocat au centre du riz.\n8. Roulez fermement le maki à l'aide du tapis.\n9. Humidifiez la bande vide pour sceller le rouleau, puis découpez-le en 6 à 8 tronçons avec un couteau bien aiguisé et humide.",
+      "imageUrl": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=800",
+      "temps": "50 min",
+      "categorie": "Plat"
+    },
+    {
+      "id": "6",
+      "titre": "Lasagnes à la Bolognaise",
+      "ingredients": "12 plaques de lasagnes, 500g de bœuf haché, 1 oignon, 1 carotte, 1 branche de céleri, 800g de sauce tomate, 1 verre de vin rouge, 50g de beurre, 50g de farine, 500ml de lait, une pincée de noix de muscade, 150g de mozzarella râpée, parmesan",
+      "instructions": "1. Préparez la sauce bolognaise : faites revenir l'oignon, la carotte et le céleri émincés. Ajoutez la viande et faites-la dorer. Déglacez au vin rouge, puis ajoutez la sauce tomate et laissez mijoter à feu doux pendant 1 heure.\n2. Préparez la béchamel : faites fondre le beurre, ajoutez la farine, puis versez le lait progressivement en fouettant jusqu'à épaississement. Assaisonnez de sel, poivre et noix de muscade.\n3. Préchauffez le four à 180°C.\n4. Dans un plat à gratin, alternez les couches : bolognaise, plaques de lasagne, béchamel, mozzarella.\n5. Terminez par une couche de béchamel saupoudrée de parmesan et de mozzarella.\n6. Enfournez pour 35 à 40 minutes jusqu'à ce que le dessus soit bien doré.",
+      "imageUrl": "https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=800",
+      "temps": "90 min",
+      "categorie": "Plat"
+    },
+    {
+      "id": "7",
+      "titre": "Tacos Mexicains au Bœuf",
+      "ingredients": "8 mini tortillas de maïs, 400g de bœuf haché, 1 sachet d'épices à tacos, 1 oignon rouge, 1 bouquet de coriandre, 2 citrons verts, 100g de feta ou fromage râpé, 1 tomate, 1 avocat, sauce piquante",
+      "instructions": "1. Faites cuire le bœuf haché dans une poêle avec les épices à tacos et un fond d'eau pendant 10 minutes.\n2. Émincez finement l'oignon rouge, coupez la tomate en dés et l'avocat en tranches.\n3. Hachez la coriandre fraîche.\n4. Réchauffez les tortillas quelques secondes à la poêle ou au micro-ondes.\n5. Assemblez les tacos : déposez la viande épicée au centre de chaque tortilla.\n6. Ajoutez les tomates, l'avocat, l'oignon rouge et parsemez de fromage et de coriandre.\n7. Servez chaud avec des quartiers de citron vert et de la sauce piquante selon vos goûts.",
+      "imageUrl": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800",
+      "temps": "25 min",
+      "categorie": "Plat"
+    },
+    {
+      "id": "8",
+      "titre": "Curry de Pois Chiches",
+      "ingredients": "400g de pois chiches cuits, 400ml de lait de coco, 200g d'épinards frais, 1 oignon, 2 gousses d'ail, 1 cuillère à soupe de gingembre râpé, 2 cuillères à soupe de curry en poudre, 1 cuillère à soupe d'huile de coco, sel, poivre, riz basmati",
+      "instructions": "1. Faites revenir l'oignon, l'ail et le gingembre émincés dans une grande sauteuse avec l'huile de coco.\n2. Ajoutez le curry en poudre et mélangez bien pendant 1 minute pour libérer les arômes.\n3. Ajoutez les pois chiches égouttés et le lait de coco. Laissez mijoter à feu doux pendant 15 minutes.\n4. Incorporez les épinards frais et laissez-les fondre dans le curry pendant 3 minutes.\n5. Assaisonnez avec du sel et du poivre.\n6. Servez chaud accompagné de riz basmati.",
+      "imageUrl": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800",
+      "temps": "30 min",
+      "categorie": "Plat"
+    },
+    {
+      "titre": "Ramen japonais au poulet",
+      "ingredients": "1 litre de bouillon de volaille\n2 cuillères à soupe de sauce soja\n1 cuillère à soupe d'huile de sésame\n2 gousses d'ail hachées\n1 morceau de gingembre râpé\nPour la garniture\n400 g de nouilles ramen\n2 filets de poulet\n2 œufs\n2 oignons verts émincés\nQuelques feuilles d'épinards\nGraines de sésame",
+      "instructions": "Étape 1 : Préparer le bouillon\nChauffer l'huile de sésame dans une casserole.\nFaire revenir l'ail et le gingembre pendant 2 minutes.\nAjouter le bouillon de volaille et la sauce soja.\nLaisser mijoter 30 minutes à feu doux.\nÉtape 2 : Cuire le poulet\nAssaisonner les filets de poulet.\nLes cuire à la poêle jusqu'à ce qu'ils soient bien dorés.\nLes découper en fines tranches.\nÉtape 3 : Préparer les œufs\nFaire cuire les œufs 6 à 7 minutes.\nLes plonger dans l'eau froide.\nLes écaler puis les couper en deux.\nÉtape 4 : Cuire les nouilles\nCuire les nouilles ramen selon les indications du paquet.\nÉgoutter.\nÉtape 5 : Dressage\nRépartir les nouilles dans les bols.\nVerser le bouillon chaud.\nAjouter le poulet, les œufs, les épinards et les oignons verts.\nSaupoudrer de graines de sésame.",
+      "imageUrl": "https://images.openai.com/static-rsc-4/bv80vAaKyy2-XihKImsligqLkBdI8TEfuRZSbQ8AY1K1Y5B5Ab8daVlc1cMnH8hLNxIpmPhzA6m6iMvwh7-v-5NCchrNQUKYyLN1-6uYuDM2jSay_g8_Yx09x1J_48HIfkte6CyfaF3M35HPGq3nzUpAjdY9_OHCW7hrRNyrmMI?purpose=inline",
+      "temps": ":40 min",
+      "categorie": "Plat",
+      "id": "_rKaXtgk9So"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
